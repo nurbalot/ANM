@@ -6,7 +6,7 @@ export function TagList({ items }: { items: string[] }) {
   return (
     <div className="flex flex-wrap gap-2">
       {items.map((item) => (
-        <span key={item} className="inline-flex rounded-full border border-ink/20 bg-white/70 px-3 py-1 text-xs font-black uppercase">
+        <span key={item} className="inline-flex rounded-pill border border-border bg-surface-strong px-3 py-1 text-xs font-black uppercase text-text-muted">
           {item}
         </span>
       ))}

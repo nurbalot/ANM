@@ -53,11 +53,17 @@
 }
 
 html {
+  min-height: 100%;
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
   position: relative;
+  display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
+  flex-direction: column;
   margin: 0;
   background:
     radial-gradient(circle at 15% 10%, rgba(125, 211, 252, 0.16), transparent 30%),
@@ -72,6 +78,15 @@ body {
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+footer {
+  flex-shrink: 0;
 }
 
 body::before {
@@ -195,4 +210,27 @@ p {
   background: var(--color-surface-hover);
   color: var(--color-text);
   box-shadow: none;
+}
+
+.card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(16px);
+}
+
+.card-hover {
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(125, 211, 252, 0.35);
+  background: var(--color-surface-hover);
+  box-shadow: var(--shadow-card), var(--shadow-glow-blue);
 }

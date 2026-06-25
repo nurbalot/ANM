@@ -4,16 +4,16 @@ type TagProps = {
 };
 
 const toneClass = {
-  default: "border-ink/20 bg-white/60 text-ink",
-  coral: "border-coral bg-coral text-cream",
-  teal: "border-teal bg-teal text-cream",
-  plum: "border-plum bg-plum text-cream",
-  lemon: "border-ink bg-lemon text-ink"
+  default: "border-border bg-surface text-text-muted",
+  coral: "border-pink/35 bg-pink/10 text-pink",
+  teal: "border-blue/35 bg-blue/10 text-blue",
+  plum: "border-purple/35 bg-purple/10 text-purple",
+  lemon: "border-warning/35 bg-warning/10 text-warning"
 };
 
 export function Tag({ children, tone = "default" }: TagProps) {
   return (
-    <span className={`inline-flex rounded-full border px-3 py-1 text-xs font-black uppercase tracking-normal ${toneClass[tone]}`}>
+    <span className={`inline-flex rounded-pill border px-3 py-1 text-xs font-black uppercase tracking-normal ${toneClass[tone]}`}>
       {children}
     </span>
   );

@@ -49,20 +49,12 @@ const config: Config = {
         purple: "var(--color-purple)",
         success: "var(--color-success)",
         warning: "var(--color-warning)",
-        error: "var(--color-error)",
-        ink: "var(--color-text)",
-        paper: "var(--color-bg)",
-        cream: "var(--color-bg-elevated)",
-        coral: "var(--color-pink-strong)",
-        teal: "var(--color-blue)",
-        plum: "var(--color-purple)",
-        lemon: "var(--color-warning)"
+        error: "var(--color-error)"
       },
       boxShadow: {
         "glow-blue": "var(--shadow-glow-blue)",
         "glow-pink": "var(--shadow-glow-pink)",
-        card: "var(--shadow-card)",
-        crisp: "var(--shadow-card)"
+        card: "var(--shadow-card)"
       },
       borderRadius: {
         sm: "var(--radius-sm)",

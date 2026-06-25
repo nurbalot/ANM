@@ -10,13 +10,13 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="ru">
-      <body className="min-h-screen font-sans antialiased">
+      <body className="flex min-h-screen flex-col font-sans antialiased">
         <SiteHeader />
-        <main>{children}</main>
-        <footer className="border-t-2 border-ink bg-ink text-cream">
-          <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-8 text-sm sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
-            <p className="font-semibold">ANM: быстрый выбор аниме под вечер, отпуск или эмоциональную перезагрузку.</p>
-            <p className="text-cream/70">MVP на локальных JSON-данных.</p>
+        <main className="flex-1">{children}</main>
+        <footer className="border-t border-border bg-bg/65 backdrop-blur-xl">
+          <div className="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-8 text-sm text-text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+            <p className="font-semibold text-text">ANM: быстрый выбор аниме под вечер, отпуск или эмоциональную перезагрузку.</p>
+            <p>MVP на локальных JSON-данных.</p>
           </div>
         </footer>
       </body>

@@ -23,7 +23,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-bg/68 shadow-[0_10px_40px_rgba(0,0,0,0.18)] backdrop-blur-xl">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-3 px-4 py-3 sm:flex-row sm:items-center sm:gap-4 sm:px-6 lg:px-8">
         <Link href="/" className="focus-ring group flex items-center gap-3 rounded-pill">
           <span className="grid h-10 w-10 place-items-center rounded-md border border-border-strong bg-surface-strong shadow-glow-pink transition group-hover:border-pink/60">
             <span className="bg-gradient-primary bg-clip-text text-lg font-extrabold text-transparent">A</span>
@@ -36,7 +36,7 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <nav className="flex flex-wrap justify-end gap-2 text-sm font-medium">
+        <nav className="grid w-full grid-cols-2 gap-2 text-sm font-medium sm:flex sm:w-auto sm:flex-wrap sm:justify-end">
           {navItems.map((item) => {
             const active = isActive(pathname, item.href);
 
@@ -45,7 +45,7 @@ export function SiteHeader() {
                 key={item.href}
                 href={item.href}
                 className={[
-                  "btn focus-ring px-3.5 py-2 text-sm",
+                  "btn focus-ring w-full px-3.5 py-2 text-center text-sm sm:w-auto",
                   active
                     ? "btn-primary"
                     : "btn-secondary"

@@ -8,8 +8,8 @@ export function TelegramNote({ anime }: { anime?: Anime }) {
   }
 
   return (
-    <aside className="border-2 border-ink bg-ink p-5 text-cream shadow-crisp">
-      <div className="flex items-center gap-2 text-sm font-black uppercase text-lemon">
+    <aside className="card p-5">
+      <div className="flex items-center gap-2 text-sm font-black uppercase text-blue">
         <MessageCircle size={18} />
         Из Telegram-канала
       </div>

@@ -23,9 +23,9 @@ function TextBlock({ title, children }: { title: string; children: React.ReactNo
   }
 
   return (
-    <section className="border-2 border-ink bg-white p-5 shadow-[4px_4px_0_#161512]">
+    <section className="card p-5">
       <h2 className="text-2xl font-black">{title}</h2>
-      <div className="mt-3 leading-7 text-ink/75">{children}</div>
+      <div className="mt-3 leading-7 text-text-muted">{children}</div>
     </section>
   );
 }
@@ -46,8 +46,16 @@ function ListBlock({ title, items }: { title: string; items: string[] }) {
   );
 }
 
-function relatedAnime(ids: string[]): Anime[] {
-  const seen = new Set<string>();
+function displayValue(value: string | number | null | undefined) {
+  if (value === null || value === undefined || value === "") {
+    return "Не указано";
+  }
+
+  return String(value);
+}
+
+function relatedAnime(ids: string[], exclude = new Set<string>()): Anime[] {
+  const seen = new Set<string>(exclude);
 
   return ids
     .map(getAnimeByReference)
@@ -71,44 +79,52 @@ export default async function AnimeDetailsPage({ params }: AnimeDetailsPageProps
   }
 
   const similar = relatedAnime(anime.similarTitles);
-  const watchAfter = relatedAnime(anime.watchAfter);
+  const watchAfter = relatedAnime(anime.watchAfter, new Set(similar.map((item) => item.id)));
 
   return (
     <article>
-      <section className="border-b-2 border-ink bg-ink text-cream">
-        <div className="mx-auto grid max-w-7xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:px-8">
+      <section className="border-b border-border">
+        <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 lg:grid-cols-[0.78fr_1.22fr] lg:px-8">
+          <div className="card p-4 sm:p-5">
+            <AnimeCover
+              src={anime.coverImage}
+              title={anime.titleRu}
+              variantKey={anime.id}
+              className="aspect-[16/10] sm:aspect-[16/9] lg:aspect-[4/3]"
+            />
+          </div>
+
           <div>
             <Link href="/anime" className="btn btn-ghost focus-ring px-4 py-2 text-sm">
               Назад к аниме
             </Link>
-            <p className="mt-8 text-sm font-black uppercase text-lemon">
-              {anime.type} / {anime.year} / {anime.status}
+            <p className="mt-7 text-sm font-black uppercase text-blue">
+              {displayValue(anime.year)} / {displayValue(anime.type)} / {displayValue(anime.status)} / {displayValue(anime.episodesCount)} серий
             </p>
-            <h1 className="mt-3 text-5xl font-black leading-none sm:text-6xl">{anime.titleRu}</h1>
-            <p className="mt-3 text-xl font-semibold text-cream/60">{anime.title}</p>
-            <p className="mt-6 max-w-3xl text-lg leading-8 text-cream/80">{anime.shortDescription}</p>
+            <div className="mt-3 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+              <div>
+                <h1 className="font-display text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">{anime.titleRu}</h1>
+                <p className="mt-3 text-xl font-semibold text-text-muted">{anime.title}</p>
+              </div>
+              <RatingBadge rating={anime.editorRating} />
+            </div>
+            <p className="mt-6 max-w-3xl text-lg leading-8 text-text-muted">{anime.shortDescription}</p>
             <div className="mt-6">
               <TagList items={anime.genres.concat(anime.moods)} />
             </div>
-          </div>
-          <div className="border-2 border-cream bg-cream p-5 text-ink shadow-[6px_6px_0_#F4C95D]">
-            <AnimeCover src={anime.coverImage} title={anime.titleRu} className="mb-5 aspect-[16/10]" />
-            <div className="flex items-center justify-between border-b-2 border-ink pb-4">
-              <span className="text-sm font-black uppercase">оценка редактора</span>
-              <RatingBadge rating={anime.editorRating} />
-            </div>
-            <dl className="mt-6 grid grid-cols-2 gap-3 text-sm">
+
+            <dl className="card mt-7 grid grid-cols-2 gap-3 p-4 text-sm sm:grid-cols-3">
               {[
                 ["Жанр", anime.primaryGenre],
                 ["Темп", anime.pace],
                 ["Вход", anime.entryLevel],
                 ["Тяжесть", anime.heaviness],
-                ["Серий", String(anime.episodesCount)],
+                ["Серий", anime.episodesCount],
                 ["Длительность", anime.episodeDuration]
               ].map(([label, value]) => (
-                <div key={label} className="border-2 border-ink bg-white p-3">
-                  <dt className="font-black uppercase text-ink/50">{label}</dt>
-                  <dd className="mt-1 font-black">{value}</dd>
+                <div key={label} className="rounded-md border border-border bg-surface-strong p-3">
+                  <dt className="font-black uppercase text-text-soft">{label}</dt>
+                  <dd className="mt-1 font-black">{displayValue(value)}</dd>
                 </div>
               ))}
             </dl>

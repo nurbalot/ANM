@@ -7,7 +7,7 @@
     "validate:data": "node scripts/validate-data.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "tsc --noEmit"
   },
   "dependencies": {
     "lucide-react": "1.21.0",
