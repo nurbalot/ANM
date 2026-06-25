@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.pnpm-store/
+
+.env
+.env.local
+.env.*.local
+
+*.log
+next-dev.err.log
+next-dev.out.log
+
+ANM.zip

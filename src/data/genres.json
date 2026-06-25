@@ -1,0 +1,157 @@
+[
+  {
+    "id": "fantasy",
+    "name": "Фэнтези",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "sport",
+    "name": "Спорт",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "music",
+    "name": "Музыка",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "slice-of-life",
+    "name": "Повседневность",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "comedy",
+    "name": "Комедия",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "action",
+    "name": "Экшен",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "drama",
+    "name": "Драма",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "thriller",
+    "name": "Триллер",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "detective",
+    "name": "Детектив",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "sci-fi",
+    "name": "Сай-фай",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "romance",
+    "name": "Романтика",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "horror",
+    "name": "Хоррор",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "adventure",
+    "name": "Приключения",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "supernatural",
+    "name": "Сверхъестественное",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "psychological",
+    "name": "Психология",
+    "isPrimaryFilter": true
+  },
+  {
+    "id": "post-apocalypse",
+    "name": "Постапокалипсис",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "superhero",
+    "name": "Супергерои",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "parody",
+    "name": "Пародия",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "noir",
+    "name": "Нуар",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "combat",
+    "name": "Боевик",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "family",
+    "name": "Семейное",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "history",
+    "name": "История",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "dark-fantasy",
+    "name": "Темное фэнтези",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "tragedy",
+    "name": "Трагедия",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "dystopia",
+    "name": "Антиутопия",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "cyberpunk",
+    "name": "Киберпанк",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "school",
+    "name": "Школа",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "black-comedy",
+    "name": "Черная комедия",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "coming-of-age",
+    "name": "Взросление",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "war-drama",
+    "name": "Военная драма",
+    "isPrimaryFilter": false
+  },
+  {
+    "id": "mysticism",
+    "name": "Мистика",
+    "isPrimaryFilter": false
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "id": "for-beginners",
+    "name": "Для новичков",
+    "slug": "for-beginners",
+    "type": "редакционная",
+    "description": "Тайтлы, с которых проще всего начать смотреть аниме.",
+    "heroTitle": "Аниме для новичков",
+    "heroDescription": "Без огромного порога входа и жанровой душнины.",
+    "priority": 1
+  },
+  {
+    "id": "after-attack-on-titan",
+    "name": "Если понравился Attack on Titan",
+    "slug": "after-attack-on-titan",
+    "type": "похожесть",
+    "description": "Драма, напряжение, конфликт и высокий эмоциональный прессинг.",
+    "heroTitle": "Что смотреть после Attack on Titan",
+    "heroDescription": "Мрачное, масштабное и эмоционально тяжелое.",
+    "priority": 1
+  },
+  {
+    "id": "dark-adult",
+    "name": "Если хочется мрачного",
+    "slug": "dark-adult",
+    "type": "вайб",
+    "description": "Мрачные, тяжелые, взрослые или тревожные тайтлы.",
+    "heroTitle": "Если хочется мрачного",
+    "heroDescription": "Тайтлы, где не обещают комфортный вечер.",
+    "priority": 1
+  },
+  {
+    "id": "no-cringe",
+    "name": "Аниме без лишнего кринжа",
+    "slug": "no-cringe",
+    "type": "редакционная",
+    "description": "Тайтлы, которые проще советовать скептикам.",
+    "heroTitle": "Аниме без лишнего кринжа",
+    "heroDescription": "Для случаев, когда не хочется оправдываться за аниме.",
+    "priority": 1
+  },
+  {
+    "id": "weekend-short",
+    "name": "Короткие тайтлы на выходные",
+    "slug": "weekend-short",
+    "type": "сценарий",
+    "description": "То, что можно посмотреть быстро, без долгого входа.",
+    "heroTitle": "Короткие тайтлы на выходные",
+    "heroDescription": "Законченные истории без подписки на 100 серий.",
+    "priority": 1
+  },
+  {
+    "id": "after-work",
+    "name": "После тяжелого рабочего дня",
+    "slug": "after-work",
+    "type": "сценарий",
+    "description": "Легкие, уютные или не слишком перегружающие тайтлы.",
+    "heroTitle": "После тяжелого рабочего дня",
+    "heroDescription": "Чтобы мозг не устраивал забастовку.",
+    "priority": 1
+  },
+  {
+    "id": "strong-drama",
+    "name": "Сильная драма",
+    "slug": "strong-drama",
+    "type": "вайб",
+    "description": "Тайтлы с эмоционально сильным сюжетом.",
+    "heroTitle": "Сильная драма",
+    "heroDescription": "Истории, после которых можно немного посидеть в тишине.",
+    "priority": 1
+  },
+  {
+    "id": "beautiful-atmospheric",
+    "name": "Красиво, стильно, атмосферно",
+    "slug": "beautiful-atmospheric",
+    "type": "вайб",
+    "description": "Тайтлы с сильной атмосферой и визуальным стилем.",
+    "heroTitle": "Красиво, стильно, атмосферно",
+    "heroDescription": "Когда хочется не только сюжет, но и чтобы глаз радовался.",
+    "priority": 1
+  },
+  {
+    "id": "action-adrenaline",
+    "name": "Мясо, экшен и адреналин",
+    "slug": "action-adrenaline",
+    "type": "жанр/вайб",
+    "description": "Драйвовые тайтлы с битвами и движем.",
+    "heroTitle": "Мясо, экшен и адреналин",
+    "heroDescription": "Когда хочется, чтобы красиво летало и взрывалось.",
+    "priority": 1
+  },
+  {
+    "id": "for-non-anime-fans",
+    "name": "Аниме, которое можно советовать тем, кто не любит аниме",
+    "slug": "for-non-anime-fans",
+    "type": "редакционная",
+    "description": "Универсальные тайтлы с понятной драматургией.",
+    "heroTitle": "Для тех, кто не любит аниме",
+    "heroDescription": "Тайтлы без необходимости читать лекцию на полчаса.",
+    "priority": 1
+  },
+  {
+    "id": "best-fantasy",
+    "name": "Лучшее фэнтези",
+    "slug": "best-fantasy",
+    "type": "жанр",
+    "description": "Фэнтези, магия, сказочные миры, приключения.",
+    "heroTitle": "Лучшее фэнтези",
+    "heroDescription": "Магия, приключения и иногда очень взрослая грусть.",
+    "priority": 1
+  },
+  {
+    "id": "sports",
+    "name": "Про спорт",
+    "slug": "sports",
+    "type": "жанр",
+    "description": "Спортивные тайтлы.",
+    "heroTitle": "Аниме про спорт",
+    "heroDescription": "Соревнования, рост, команда и пот.",
+    "priority": 1
+  },
+  {
+    "id": "ghibli-shinkai-vibe",
+    "name": "Близко к Миядзаки, Гибли и Макото Синкаю",
+    "slug": "ghibli-shinkai-vibe",
+    "type": "вайб",
+    "description": "Сказочные, красивые, меланхоличные или теплые фильмы и сериалы.",
+    "heroTitle": "Близко к Гибли и Синкаю",
+    "heroDescription": "Красиво, сказочно, меланхолично.",
+    "priority": 1
+  },
+  {
+    "id": "music",
+    "name": "Про музыку",
+    "slug": "music",
+    "type": "жанр",
+    "description": "Тайтлы про музыку, группы и творчество.",
+    "heroTitle": "Аниме про музыку",
+    "heroDescription": "Группы, сцена, репетиции и творчество.",
+    "priority": 1
+  },
+  {
+    "id": "slice-of-life",
+    "name": "Повседневность",
+    "slug": "slice-of-life",
+    "type": "жанр/вайб",
+    "description": "Спокойные истории про жизнь, быт и маленькие события.",
+    "heroTitle": "Повседневность",
+    "heroDescription": "Когда ничего глобального не происходит, но становится тепло.",
+    "priority": 1
+  },
+  {
+    "id": "best-90s",
+    "name": "Лучшие аниме 90-х",
+    "slug": "best-90s",
+    "type": "эпоха",
+    "description": "Культовые тайтлы 1990-х.",
+    "heroTitle": "Лучшие аниме 90-х",
+    "heroDescription": "Классика и старая школа.",
+    "priority": 2
+  },
+  {
+    "id": "best-00s",
+    "name": "Лучшие аниме 00-х",
+    "slug": "best-00s",
+    "type": "эпоха",
+    "description": "Культовые тайтлы 2000-х.",
+    "heroTitle": "Лучшие аниме 00-х",
+    "heroDescription": "Большие хиты и странные эксперименты.",
+    "priority": 2
+  },
+  {
+    "id": "best-animation",
+    "name": "Лучшая рисовка и анимация",
+    "slug": "best-animation",
+    "type": "редакционная",
+    "description": "Визуально сильные тайтлы.",
+    "heroTitle": "Лучшая рисовка и анимация",
+    "heroDescription": "Когда можно смотреть ради того, как это сделано.",
+    "priority": 1
+  },
+  {
+    "id": "comedy-light",
+    "name": "Комедия и легкое настроение",
+    "slug": "comedy-light",
+    "type": "жанр/вайб",
+    "description": "Смешные, легкие и расслабляющие тайтлы.",
+    "heroTitle": "Комедия и легкое настроение",
+    "heroDescription": "Чтобы выдохнуть и посмеяться.",
+    "priority": 1
+  }
+]
